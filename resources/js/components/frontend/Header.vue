@@ -2,7 +2,7 @@
 import { ref, computed, getCurrentInstance } from 'vue';
 import { usePage } from '@inertiajs/vue3';
 import { router } from '@inertiajs/vue3';
-import LanguageSwitcher from '@/components/LanguageSwitcher.vue';
+// import LanguageSwitcher from '@/components/LanguageSwitcher.vue';
 import CartSidebar from '@/components/frontend/CartSidebar.vue';
 import MobileSidebar from '@/components/frontend/MobileSidebar.vue';
 import { Link } from "@inertiajs/vue3";
@@ -171,9 +171,9 @@ const toggleSearch = () => {
                     </div>
 
                     <!-- Language Switcher - Visible on both mobile and desktop -->
-                    <div>
+                    <!-- <div>
                         <LanguageSwitcher />
-                    </div>
+                    </div> -->
                     <div class="block lg:hidden">
                         <a-dropdown v-if="isAuthenticated" trigger="click">
                             <a-button class="text-[18px] p-0" type="text" shape="circle">

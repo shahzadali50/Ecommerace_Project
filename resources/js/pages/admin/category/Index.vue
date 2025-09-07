@@ -3,7 +3,6 @@ import AdminLayout from '@/layouts/AdminLayout.vue';
 import { Head, useForm } from '@inertiajs/vue3';
 import { Modal } from 'ant-design-vue';
 import { ref } from 'vue';
-import { Link } from '@inertiajs/vue3';
 import dayjs from "dayjs";
 import DataTable from 'datatables.net-vue3';
 import DataTablesCore from 'datatables.net-dt';
@@ -29,18 +28,6 @@ const props =defineProps<{
     };
     categoriesForTree: Array<any>;
 }>();
-
-// Transform categories into Ant Design's options format
-const categoryOptions = computed(() => {
-  return props.categories?.data?.map((category: any) => ({
-    value: category.id,
-    label: category.name,
-  })) || [];
-});
-
-const filterOption = (input: string, option: any) => {
-  return option.label.toLowerCase().includes(input.toLowerCase());
-};
 
 const form = useForm({
     name: '',

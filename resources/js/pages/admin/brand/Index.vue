@@ -238,8 +238,8 @@ const getOriginalFilename = (path: string) => {
             </div>
           </div>
           <DataTable
-            v-if="brands?.data"
-            :data="brands.data"
+            v-if="props.brands?.data"
+            :data="props.brands.data"
             :columns="dataTableColumns"
             :options="options"
             class="display"

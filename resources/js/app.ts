@@ -1,5 +1,4 @@
 import '../css/app.css';
-
 import { createInertiaApp } from '@inertiajs/vue3';
 import { resolvePageComponent } from 'laravel-vite-plugin/inertia-helpers';
 import type { DefineComponent } from 'vue';
@@ -42,7 +41,7 @@ createInertiaApp({
             .mount(el);
     },
     progress: {
-        color: '#ff0033',
+        color: 'rgb(93, 176, 147)',
     },
 });
 
